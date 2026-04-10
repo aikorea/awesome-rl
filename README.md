@@ -8,6 +8,7 @@ We have pages for other topics: [awesome-rnn](https://github.com/kjw0612/awesome
 
 Maintainers: [Hyunsoo Kim](http://sites.duke.edu/hyunsookim/), [Jiwon Kim](http://github.com/kjw0612)
 
+- [Gitstar](https://dev.gitstar.ai?utm_medium=github_readme&utm_source=awesome_list&utm_campaign=aikorea_awesome-rl) - Follow developers on GitHub and get a feed of what they star and build.
 ## Contributing
 Please feel free to [pull requests](https://github.com/aikorea/awesome-rl/pulls)
 
