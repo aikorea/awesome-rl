@@ -31,6 +31,7 @@ Please feel free to [pull requests](https://github.com/aikorea/awesome-rl/pulls)
 
 ## Codes
  - Codes for examples and exercises in Richard Sutton and Andrew Barto's Reinforcement Learning: An Introduction
+- [arXiv Preprints Research MCP](https://www.mcpstamp.com/free-servers/arxiv-preprints-research-mcp/) - Open MCP server for searching reinforcement learning preprints on arXiv.
     - [Python Code](https://github.com/ShangtongZhang/reinforcement-learning-an-introduction)
     - [MATLAB Code (BROKEN LINK)](http://waxworksmath.com/Authors/N_Z/Sutton/sutton.html)
     - [C/Lisp Code](http://incompleteideas.net/book/code/code2nd.html)
