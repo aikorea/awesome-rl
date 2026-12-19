@@ -274,6 +274,7 @@ Computer Games
  - [Deep Q-Learning with Tensor Flow](https://github.com/nivwusquorum/tensorflow-deepq) - A deep Q learning demonstration using Google Tensorflow
  - [Reinforcement Learning Demo](http://cs.stanford.edu/people/karpathy/reinforcejs/) - A reinforcement learning demo using reinforcejs by Andrej Karpathy
  - [DouDizhu Demo (Poker Game)](https://douzero.org/) - A reinforcement learning demo in Chinese poker DouDizhu
+ - [Handel Demo (Board Game)](https://zorzalabs.github.io/handel/play/) - A browser demo where you trade and negotiate against a self-play reinforcement learning agent in a property-trading board game
 
 ## Open Source Reinforcement Learning Platforms
 - [OpenAI gym](https://github.com/openai/gym) - A toolkit for developing and comparing reinforcement learning algorithms
