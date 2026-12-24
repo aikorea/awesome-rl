@@ -300,6 +300,8 @@ Computer Games
 - [DI-engine](https://github.com/opendilab/DI-engine) - DI-engine is a generalized Decision Intelligence engine. It supports most basic deep reinforcement learning (DRL) algorithms, such as DQN, PPO, SAC, and domain-specific algorithms like QMIX in multi-agent RL, GAIL in inverse RL, and RND in exploration problems.
 - [Jumanji](https://github.com/instadeepai/jumanji) - A Suite of Industry-Driven Hardware-Accelerated RL Environments written in JAX.
 - [RLCard](https://github.com/datamllab/rlcard/) - A toolkit for reinforcement learning in card games.
+- [opsgym](https://github.com/skelf-labs/opsgym) - Procedural scheduling, routing, packing, rostering and plan-repair tasks as Gymnasium environments, with exact rewards scored against a solver-proven optimum and random and greedy baselines over sealed test seeds.
+- [WareMax](https://github.com/darg-labs/waremax) - Deterministic warehouse simulator with Gymnasium environments for robot dispatching, with random, heuristic and rollout baselines over 30 sealed seeds; learned agents so far stay below the best heuristic.
 
 ## valuable Contributors👩‍💻👨‍💻 :
 
