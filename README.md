@@ -300,6 +300,7 @@ Computer Games
 - [DI-engine](https://github.com/opendilab/DI-engine) - DI-engine is a generalized Decision Intelligence engine. It supports most basic deep reinforcement learning (DRL) algorithms, such as DQN, PPO, SAC, and domain-specific algorithms like QMIX in multi-agent RL, GAIL in inverse RL, and RND in exploration problems.
 - [Jumanji](https://github.com/instadeepai/jumanji) - A Suite of Industry-Driven Hardware-Accelerated RL Environments written in JAX.
 - [RLCard](https://github.com/datamllab/rlcard/) - A toolkit for reinforcement learning in card games.
+- [DECOY](https://github.com/HATS-ICT/decoy) - A PettingZoo-compatible multi-agent simulator that abstracts Counter-Strike: Global Offensive into waypoint-level movement decisions.
 
 ## valuable Contributors👩‍💻👨‍💻 :
 
